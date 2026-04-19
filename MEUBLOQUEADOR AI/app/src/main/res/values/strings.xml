@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">Meu Bloqueador</string>
-    <string name="accessibility_service_description">Este serviço monitora sites e aplicativos para bloquear conteúdos que você deseja evitar. Ajuda no controle de vícios e bem-estar digital.</string>
-    <string name="block_title">Site Bloqueado</string>
-    <string name="block_message">Este site foi bloqueado para o seu bem-estar.</string>
-    <string name="button_exit">Sair</string>
-    <string name="button_close">Fechar</string>
-</resources>
