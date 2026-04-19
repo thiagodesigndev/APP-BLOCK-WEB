@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class * extends android.accessibilityservice.AccessibilityService { *; }
+-keep class com.meubloqueador.app.** { *; }
